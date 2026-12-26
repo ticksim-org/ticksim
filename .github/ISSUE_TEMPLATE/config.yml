@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: 文档
+    url: https://ticksim.cn/docs
+    about: 快速开始、撮合和交易规则、SDK 参考，先查一下有没有写
+  - name: 安全问题
+    url: mailto:support@ticksim.cn
+    about: 安全问题请发邮件，不要公开提 issue
